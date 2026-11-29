@@ -15,9 +15,7 @@ A personal, non-commercial **LANCER** tactics roguelike that runs in the browser
 
 ## Play
 
-**Online:** once GitHub Pages is enabled, the game is at <https://zlt298.github.io/Dreams-of-Vermillion-/>. Nothing to install: progress saves in your browser.
-
-**Locally:** you need Node.js 22 and a browser with WebGL.
+You need Node.js 22 and a browser with WebGL.
 
 ```bash
 git clone --recurse-submodules https://github.com/zlt298/Dreams-of-Vermillion-.git

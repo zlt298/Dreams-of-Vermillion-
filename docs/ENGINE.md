@@ -94,14 +94,9 @@ game/src/render        Three.js isometric view
 game/src/ui            screens and battle HUD
 data/enemies           enemy team files
 docs/                  enemy ruleset
-.github/workflows      GitHub Pages deploy
+.github/workflows      CI (typecheck, tests, build, e2e)
 ```
 
-### Deploying to GitHub Pages
+### Production build
 
-`.github/workflows/pages.yml` runs the tests, builds `game/dist` and publishes it on every push to `main` (or by hand from the Actions tab). One-time setup, with the repo public:
-
-1. Settings → Pages → **Source: GitHub Actions**.
-2. Push to `main`, or run **Deploy to GitHub Pages** from the Actions tab.
-
-The build uses relative asset paths (`base: './'` in `vite.config.ts`), so it works under any subpath. To smoke-test a production build: `npm run build && npx vite preview`, or point the e2e test at any URL with `E2E_URL=<url> npm run e2e`.
+The game builds to static files in `game/dist` that can be hosted anywhere (a GitHub Pages deploy workflow existed earlier and is in git history if you want it back). The build uses relative asset paths (`base: './'` in `vite.config.ts`), so it works under any subpath. To smoke-test a production build: `npm run build && npx vite preview`, or point the e2e test at any URL with `E2E_URL=<url> npm run e2e`.
